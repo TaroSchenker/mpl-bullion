@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpl-bullion"
+version = "1.0.0"
+description = "Matplotlib visualisations for UK precious-metal hallmarks (Hallmarking Act 1973), carat purity alloys, Royal Mint bullion coins, scrap dealer payout bands, and Zakat nisab thresholds."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = ["matplotlib>=3.6"]
+authors = [
+  {name = "London Gold Exchange (Known by One, LLC)", email = "contact@londongoldexchange.co.uk"}
+]
+keywords = [
+  "matplotlib",
+  "gold",
+  "bullion",
+  "hallmarks",
+  "hallmarking-act-1973",
+  "precious-metals",
+  "sovereign",
+  "britannia",
+  "zakat",
+  "visualisation",
+  "finance",
+  "uk",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: Matplotlib",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Visualization",
+]
+
+[project.urls]
+Homepage = "https://londongoldexchange.co.uk/developers"
+Documentation = "https://londongoldexchange.co.uk/developers"
+Repository = "https://github.com/TaroSchenker/mpl-bullion"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,67 @@
+"""Matplotlib visualisations for UK precious-metal hallmarks, bullion coins, and Zakat nisab."""
+
+from .constants import (
+    BULLION_COINS,
+    CARAT_ALLOY_STANDARDS,
+    NISAB_GOLD_GRAMS,
+    NISAB_SILVER_GRAMS,
+    PENNYWEIGHT_GRAMS,
+    SITE_URL,
+    STATUTORY_CARAT_FINENESS,
+    STATUTORY_CARAT_PURITY,
+    TOLA_GRAMS,
+    TROY_OUNCE_GRAMS,
+    TYPICAL_SCRAP_PAYOUT_MAX_RATE,
+    TYPICAL_SCRAP_PAYOUT_MIN_RATE,
+    ZAKAT_RATE,
+    BullionCoinRow,
+    CaratAlloyRow,
+    normalize_carat,
+    weight_to_grams,
+)
+from .plots import (
+    build_carat_alloy_data,
+    build_coin_comparison_data,
+    build_scrap_sensitivity_data,
+    build_zakat_nisab_data,
+    plot_carat_alloy_breakdown,
+    plot_scrap_payout_sensitivity,
+    plot_uk_coin_comparison,
+    plot_zakat_nisab_gauge,
+)
+from .style import BULLION_COLORS, BULLION_RC_PARAMS, apply_bullion_style, bullion_style_context
+
+__version__ = "1.0.0"
+
+__all__ = [
+    "__version__",
+    "SITE_URL",
+    "TROY_OUNCE_GRAMS",
+    "PENNYWEIGHT_GRAMS",
+    "TOLA_GRAMS",
+    "TYPICAL_SCRAP_PAYOUT_MIN_RATE",
+    "TYPICAL_SCRAP_PAYOUT_MAX_RATE",
+    "NISAB_GOLD_GRAMS",
+    "NISAB_SILVER_GRAMS",
+    "ZAKAT_RATE",
+    "CARAT_ALLOY_STANDARDS",
+    "STATUTORY_CARAT_PURITY",
+    "STATUTORY_CARAT_FINENESS",
+    "BULLION_COINS",
+    "CaratAlloyRow",
+    "BullionCoinRow",
+    "normalize_carat",
+    "weight_to_grams",
+    "BULLION_COLORS",
+    "BULLION_RC_PARAMS",
+    "apply_bullion_style",
+    "bullion_style_context",
+    "build_carat_alloy_data",
+    "build_scrap_sensitivity_data",
+    "build_coin_comparison_data",
+    "build_zakat_nisab_data",
+    "plot_carat_alloy_breakdown",
+    "plot_scrap_payout_sensitivity",
+    "plot_uk_coin_comparison",
+    "plot_zakat_nisab_gauge",
+]
